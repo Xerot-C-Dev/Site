@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ZenXSecurity — Elite Penetration Testing, Red Team Operations, Security Architecture & Cybersecurity Academy. Trusted offensive security specialists.">
+    <meta name="keywords" content="penetration testing, red team, cybersecurity, ethical hacking, security assessment, offensive security, ZenXSecurity">
+    <meta name="author" content="ZenXSecurity">
+    <meta name="theme-color" content="#070b12">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="ZenXSecurity | Elite Offensive Security">
+    <meta property="og:description" content="Penetration Testing • Red Team Operations • Security Architecture • Academy. Precision. Discretion. Results.">
+    <meta property="og:url" content="https://YOUR-DOMAIN.com/">
+    <meta property="og:site_name" content="ZenXSecurity">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="ZenXSecurity | Elite Offensive Security">
+    <meta name="twitter:description" content="Penetration Testing • Red Team Operations • Security Architecture • Academy.">
+
+    <title>ZenXSecurity | Elite Offensive Security</title>
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="noise"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <div class="logo-mark">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 4L6 11v11c0 9.5 6.2 18.4 14 21 7.8-2.6 14-11.5 14-21V11L20 4z" stroke="currentColor" stroke-width="1.8" fill="none"/>
+                        <path d="M20 14v10M15 19h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-name">Zen<span>X</span>Security</span>
+                    <span class="logo-tag">Offensive Security</span>
+                </div>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#methodology" class="nav-link">Methodology</a></li>
+                <li><a href="#engagements" class="nav-link">Engagements</a></li>
+                <li><a href="#academy" class="nav-link">Academy</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Engage</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-grid"></div>
+            <div class="hero-glow"></div>
+            <div class="hero-line"></div>
+        </div>
+
+        <div class="container hero-inner">
+            <div class="hero-content">
+                <div class="hero-eyebrow">
+                    <span class="eyebrow-line"></span>
+                    <span>Elite Offensive Security Practice</span>
+                </div>
+
+                <h1 class="hero-title">
+                    We find what<br>
+                    others <span class="italic">miss</span>.
+                </h1>
+
+                <p class="hero-lead">
+                    ZenXSecurity delivers precision penetration testing, adversary simulation, 
+                    and security architecture for organizations that refuse to leave risk to chance.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">
+                        Request Engagement
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#services" class="btn btn-ghost">
+                        Explore Capabilities
+                    </a>
+                </div>
+
+                <div class="hero-meta">
+                    <div class="meta-item">
+                        <span class="meta-value">150+</span>
+                        <span class="meta-label">Engagements Delivered</span>
+                    </div>
+                    <div class="meta-divider"></div>
+                    <div class="meta-item">
+                        <span class="meta-value">98%</span>
+                        <span class="meta-label">Client Retention</span>
+                    </div>
+                    <div class="meta-divider"></div>
+                    <div class="meta-item">
+                        <span class="meta-value">24h</span>
+                        <span class="meta-label">Initial Response</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="terminal">
+                    <div class="terminal-bar">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="terminal-title">zenx — session</span>
+                    </div>
+                    <div class="terminal-body">
+                        <div class="line"><span class="prompt">$</span> <span class="cmd">nmap -sV -sC target.corp</span></div>
+                        <div class="line dim">PORT     STATE  SERVICE  VERSION</div>
+                        <div class="line dim">22/tcp   open   ssh      OpenSSH 8.9</div>
+                        <div class="line dim">443/tcp  open   https    nginx 1.24</div>
+                        <div class="line"><span class="prompt">$</span> <span class="cmd">./exploit.py --target 443</span></div>
+                        <div class="line success">[+] Critical: Auth bypass identified</div>
+                        <div class="line success">[+] High: SSRF → Internal pivot</div>
+                        <div class="line"><span class="prompt">$</span> <span class="cmd typing">report --severity executive</span><span class="cursor">█</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-label">Capabilities</span>
+                <h2 class="section-title">What we deliver</h2>
+                <p class="section-desc">
+                    Focused offensive security services designed for clarity, depth, and actionable outcomes.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-num">01</div>
+                    <div class="service-icon"><i class="fas fa-user-secret"></i></div>
+                    <h3>Penetration Testing</h3>
+                    <p>
+                        Comprehensive assessments across web applications, APIs, networks, 
+                        cloud environments, and mobile platforms. Clear findings. Prioritized remediation.
+                    </p>
+                    <ul>
+                        <li>Web & API Security Testing</li>
+                        <li>External & Internal Network</li>
+                        <li>Cloud Configuration Reviews</li>
+                        <li>Mobile Application Testing</li>
+                    </ul>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-num">02</div>
+                    <div class="service-icon"><i class="fas fa-crosshairs"></i></div>
+                    <h3>Red Team Operations</h3>
+                    <p>
+                        Full-scope adversary simulation that tests detection, response, and 
+                        organizational resilience under realistic attack conditions.
+                    </p>
+                    <ul>
+                        <li>Adversary Emulation</li>
+                        <li>Social Engineering</li>
+                        <li>Physical & Hybrid Scenarios</li>
+                        <li>Purple Team Collaboration</li>
+                    </ul>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-num">03</div>
+                    <div class="service-icon"><i class="fas fa-drafting-compass"></i></div>
+                    <h3>Security Architecture</h3>
+                    <p>
+                        Design reviews, secure development guidance, and strategic advisory 
+                        to harden systems before threats materialize.
+                    </p>
+                    <ul>
+                        <li>Architecture & Threat Modeling</li>
+                        <li>Secure SDLC Implementation</li>
+                        <li>Compliance Readiness</li>
+                        <li>Security Program Advisory</li>
+                    </ul>
+                </article>
+
+                <article class="service-card featured">
+                    <div class="service-badge">Core Offering</div>
+                    <div class="service-num">04</div>
+                    <div class="service-icon"><i class="fas fa-file-signature"></i></div>
+                    <h3>Managed Engagements</h3>
+                    <p>
+                        Ongoing partnerships through retainers and structured programs. 
+                        Continuous testing, priority access, and strategic oversight.
+                    </p>
+                    <ul>
+                        <li>Monthly Security Retainers</li>
+                        <li>Continuous Testing Programs</li>
+                        <li>Priority Specialist Access</li>
+                        <li>Executive Reporting Cadence</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section methodology" id="methodology">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-label">Approach</span>
+                <h2 class="section-title">How we work</h2>
+                <p class="section-desc">
+                    A disciplined methodology refined through hundreds of real-world engagements.
+                </p>
+            </div>
+
+            <div class="method-timeline">
+                <div class="method-step">
+                    <div class="step-marker"><span>01</span></div>
+                    <div class="step-content">
+                        <h3>Scoping & Intelligence</h3>
+                        <p>We define clear objectives, map the attack surface, and establish rules of engagement. No ambiguity. No scope creep.</p>
+                    </div>
+                </div>
+                <div class="method-step">
+                    <div class="step-marker"><span>02</span></div>
+                    <div class="step-content">
+                        <h3>Reconnaissance & Analysis</h3>
+                        <p>Deep technical and open-source intelligence gathering to understand your environment the way an adversary would.</p>
+                    </div>
+                </div>
+                <div class="method-step">
+                    <div class="step-marker"><span>03</span></div>
+                    <div class="step-content">
+                        <h3>Exploitation & Validation</h3>
+                        <p>Controlled exploitation of identified weaknesses with rigorous validation to eliminate false positives and quantify real risk.</p>
+                    </div>
+                </div>
+                <div class="method-step">
+                    <div class="step-marker"><span>04</span></div>
+                    <div class="step-content">
+                        <h3>Reporting & Collaboration</h3>
+                        <p>Executive summaries paired with technical depth. We stay engaged through remediation and retesting until issues are resolved.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section engagements" id="engagements">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-label">Partnership Models</span>
+                <h2 class="section-title">Engagement structures</h2>
+                <p class="section-desc">
+                    Transparent models designed to match your risk profile and operational cadence.
+                </p>
+            </div>
+
+            <div class="engagements-grid">
+                <div class="engage-card">
+                    <div class="engage-header">
+                        <h3>Project-Based</h3>
+                        <span class="engage-type">Fixed Scope</span>
+                    </div>
+                    <p class="engage-desc">Ideal for defined assessments with clear deliverables and timelines.</p>
+                    <ul class="engage-features">
+                        <li><i class="fas fa-check"></i> Defined scope & timeline</li>
+                        <li><i class="fas fa-check"></i> Full technical + executive report</li>
+                        <li><i class="fas fa-check"></i> Remediation guidance</li>
+                        <li><i class="fas fa-check"></i> One complimentary retest</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Request Quote</a>
+                </div>
+
+                <div class="engage-card highlight">
+                    <div class="engage-ribbon">Most Selected</div>
+                    <div class="engage-header">
+                        <h3>Retainer</h3>
+                        <span class="engage-type">Ongoing Partnership</span>
+                    </div>
+                    <p class="engage-desc">Continuous access to specialists with flexible hours and priority scheduling.</p>
+                    <ul class="engage-features">
+                        <li><i class="fas fa-check"></i> Dedicated hours bank</li>
+                        <li><i class="fas fa-check"></i> Priority engagement scheduling</li>
+                        <li><i class="fas fa-check"></i> Continuous advisory access</li>
+                        <li><i class="fas fa-check"></i> Quarterly strategy reviews</li>
+                        <li><i class="fas fa-check"></i> Preferential project rates</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Start Partnership</a>
+                </div>
+
+                <div class="engage-card">
+                    <div class="engage-header">
+                        <h3>Enterprise Program</h3>
+                        <span class="engage-type">Custom Engagement</span>
+                    </div>
+                    <p class="engage-desc">Full-scale security programs integrated into your operational fabric.</p>
+                    <ul class="engage-features">
+                        <li><i class="fas fa-check"></i> Dedicated specialist team</li>
+                        <li><i class="fas fa-check"></i> SLA-backed response times</li>
+                        <li><i class="fas fa-check"></i> SDLC & DevSecOps integration</li>
+                        <li><i class="fas fa-check"></i> Board-level reporting</li>
+                        <li><i class="fas fa-check"></i> Included training pathways</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Discuss Program</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section academy" id="academy">
+        <div class="container">
+            <div class="academy-layout">
+                <div class="academy-intro">
+                    <span class="section-label">ZenX Academy</span>
+                    <h2 class="section-title">Train with practitioners</h2>
+                    <p>
+                        Our academy is built by active offensive security professionals. 
+                        No pure theory. Every module is grounded in real engagement experience, 
+                        realistic labs, and current attacker tradecraft.
+                    </p>
+                    <div class="academy-points">
+                        <div class="point">
+                            <i class="fas fa-laptop-code"></i>
+                            <div>
+                                <strong>Hands-on Labs</strong>
+                                <span>Isolated environments mirroring production systems</span>
+                            </div>
+                        </div>
+                        <div class="point">
+                            <i class="fas fa-user-tie"></i>
+                            <div>
+                                <strong>Practitioner Instructors</strong>
+                                <span>Active consultants and researchers</span>
+                            </div>
+                        </div>
+                        <div class="point">
+                            <i class="fas fa-certificate"></i>
+                            <div>
+                                <strong>Certification Alignment</strong>
+                                <span>Pathways that support industry credentials</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">
+                        Inquire About Training
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="academy-courses">
+                    <div class="course">
+                        <span class="course-level">Foundation</span>
+                        <h4>Cybersecurity Fundamentals</h4>
+                        <p>Core concepts, networking, Linux, and the security mindset.</p>
+                        <span class="course-meta"><i class="far fa-clock"></i> 4 weeks</span>
+                    </div>
+                    <div class="course">
+                        <span class="course-level mid">Intermediate</span>
+                        <h4>Web Application Security</h4>
+                        <p>OWASP methodologies, practical exploitation, and secure development.</p>
+                        <span class="course-meta"><i class="far fa-clock"></i> 6 weeks</span>
+                    </div>
+                    <div class="course">
+                        <span class="course-level mid">Intermediate</span>
+                        <h4>Cloud Security Essentials</h4>
+                        <p>AWS & Azure security architecture, identity, and common pitfalls.</p>
+                        <span class="course-meta"><i class="far fa-clock"></i> 5 weeks</span>
+                    </div>
+                    <div class="course">
+                        <span class="course-level adv">Advanced</span>
+                        <h4>Offensive Operations</h4>
+                        <p>Red team tradecraft, post-exploitation, and adversary simulation.</p>
+                        <span class="course-meta"><i class="far fa-clock"></i> 8 weeks</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section philosophy" id="about">
+        <div class="container">
+            <div class="philosophy-grid">
+                <div class="philosophy-content">
+                    <span class="section-label">Philosophy</span>
+                    <h2 class="section-title">Built on precision<br>and discretion</h2>
+                    <p>
+                        ZenXSecurity exists for organizations that treat security as a core 
+                        operational discipline rather than a compliance checkbox. We value 
+                        clarity over noise, evidence over assumption, and lasting improvement 
+                        over theatrical findings.
+                    </p>
+                    <p>
+                        Our team is composed of practitioners who remain active in research 
+                        and real engagements. We bring current attacker perspectives into 
+                        every assessment while maintaining the highest standards of professionalism 
+                        and confidentiality.
+                    </p>
+                </div>
+                <div class="philosophy-values">
+                    <div class="value-card">
+                        <span class="value-num">01</span>
+                        <h4>Precision</h4>
+                        <p>Every finding is validated. Every recommendation is actionable.</p>
+                    </div>
+                    <div class="value-card">
+                        <span class="value-num">02</span>
+                        <h4>Discretion</h4>
+                        <p>We operate with absolute confidentiality and professional restraint.</p>
+                    </div>
+                    <div class="value-card">
+                        <span class="value-num">03</span>
+                        <h4>Impact</h4>
+                        <p>We measure success by the reduction of real risk, not report length.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-label">Engage</span>
+                <h2 class="section-title">Begin the conversation</h2>
+                <p class="section-desc">
+                    Whether you need a focused assessment, an ongoing partnership, or training 
+                    for your team — we respond within one business day.
+                </p>
+            </div>
+
+            <div class="contact-layout">
+                <div class="contact-details">
+                    <div class="detail-card">
+                        <div class="detail-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Direct Email</h4>
+                            <a href="mailto:zensec-xerot@proton.me">zensec-xerot@proton.me</a>
+                            <span>Primary channel for all inquiries</span>
+                        </div>
+                    </div>
+                    <div class="detail-card">
+                        <div class="detail-icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h4>Response Standard</h4>
+                            <strong>Within 24 hours</strong>
+                            <span>Business days · Priority for retainers</span>
+                        </div>
+                    </div>
+                    <div class="detail-card">
+                        <div class="detail-icon"><i class="fas fa-globe"></i></div>
+                        <div>
+                            <h4>Delivery Model</h4>
+                            <strong>Remote & On-site</strong>
+                            <span>Flexible engagement formats</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Work Email</label>
+                            <input type="email" id="email" name="email" placeholder="you@company.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Area of Interest</label>
+                        <select id="service" name="service" required>
+                            <option value="" disabled selected>Select an option</option>
+                            <option value="pentesting">Penetration Testing</option>
+                            <option value="redteam">Red Team Operations</option>
+                            <option value="architecture">Security Architecture</option>
+                            <option value="retainer">Managed Retainer</option>
+                            <option value="academy">ZenX Academy</option>
+                            <option value="other">General Inquiry</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Describe your objectives, timeline, or questions..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                        Send Inquiry
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+
+                    <p class="form-note">
+                        Opens your email client pre-filled to 
+                        <strong>zensec-xerot@proton.me</strong>
+                    </p>
+
+                    <div id="formSuccess" class="form-success" style="display:none;">
+                        <i class="fas fa-check-circle"></i>
+                        <p>Your email client should open with the message ready. If it doesn’t, write us directly at <a href="mailto:zensec-xerot@proton.me">zensec-xerot@proton.me</a>.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <div class="logo-mark">
+                            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 4L6 11v11c0 9.5 6.2 18.4 14 21 7.8-2.6 14-11.5 14-21V11L20 4z" stroke="currentColor" stroke-width="1.8" fill="none"/>
+                                <path d="M20 14v10M15 19h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-name">Zen<span>X</span>Security</span>
+                        </div>
+                    </a>
+                    <p>Elite offensive security services for organizations that demand precision and results.</p>
+                </div>
+
+                <div class="footer-cols">
+                    <div class="footer-col">
+                        <h5>Services</h5>
+                        <a href="#services">Penetration Testing</a>
+                        <a href="#services">Red Team Operations</a>
+                        <a href="#services">Security Architecture</a>
+                        <a href="#engagements">Managed Engagements</a>
+                    </div>
+                    <div class="footer-col">
+                        <h5>Company</h5>
+                        <a href="#methodology">Methodology</a>
+                        <a href="#academy">Academy</a>
+                        <a href="#about">Philosophy</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                    <div class="footer-col">
+                        <h5>Contact</h5>
+                        <a href="mailto:zensec-xerot@proton.me" class="footer-email">zensec-xerot@proton.me</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; <span id="year"></span> ZenXSecurity. All rights reserved.</span>
+                <span class="footer-tagline">Precision. Discretion. Impact.</span>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
